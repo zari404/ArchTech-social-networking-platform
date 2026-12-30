@@ -1,0 +1,147 @@
+# 🌿 CampusConnect – Student Social Network Platform
+
+CampusConnect is a student-focused social networking platform developed as **Task 4** of my Web Development Internship at **Arch Technologies**.
+
+The platform provides students with a space to connect, share posts, interact with friends, join study groups, and manage their profile privacy.
+
+## ✨ Features
+
+### 👤 User Authentication
+- Student registration and login.
+- Session-based authentication.
+- Protected pages for authenticated users.
+- Logout functionality.
+
+### 📝 News Feed
+- Create and publish posts.
+- Share images with posts.
+- View posts from other students.
+- Like and unlike posts.
+- Add comments to posts.
+- Delete your own posts.
+
+### 🤝 Friends Management
+- Send friend requests.
+- Accept friend requests.
+- View accepted friends.
+- Manage friend connections.
+
+### 👥 Study Groups
+- Access the Study Groups section.
+- Explore and manage study group functionality.
+
+### 🔒 Privacy Settings
+- Manage profile visibility.
+- Control who can send friend requests.
+- Manage email visibility.
+- Manage phone number visibility.
+- Apply privacy settings to profile and feed visibility.
+
+### 🔔 Real-Time Notifications
+- Socket.IO integration.
+- Real-time updates and notification messages.
+
+### 📱 User Interface
+- Responsive layout.
+- Student-friendly navigation.
+- Consistent branding across pages.
+- Green and cream color theme.
+
+## 🛠️ Technologies Used
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+- MySQL
+- Socket.IO
+- Express Session
+- Multer
+
+### Database
+- MySQL
+
+## 📂 Project Structure
+
+```text
+CampusConnect/
+│
+├── frontend/
+│   ├── dashboard.html
+│   ├── feed.html
+│   ├── friends.html
+│   ├── groups.html
+│   ├── profile.html
+│   ├── privacy.html
+│   ├── style.css
+│   ├── script.js
+│   └── campusconnect-logo.png
+│
+├── backend/
+│   ├── routes/
+│   ├── middleware/
+│   ├── uploads/
+│   ├── server.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── database/
+│   └── campusconnect.sql
+│
+├── README.md
+└── .gitignore
+```
+
+*Note: Adjust the structure above to match your actual project folders and filenames.*
+
+## 🚀 Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Open the Project
+
+```bash
+cd CampusConnect
+```
+
+### 3. Install Dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### 4. Configure the Database
+
+- Create a MySQL database named `campusconnect_db`.
+- Import your project SQL file.
+- Configure your database connection settings.
+- Set required environment variables in your local `.env` file.
+
+### 5. Start the Server
+
+```bash
+node server.js
+```
+
+### 6. Open the Application
+
+Open the local application URL configured by your backend, for example:
+
+```text
+http://localhost:3000
+```
+
+## 🔐 Security and Privacy
+
+- Session-based authentication.
+- Protected routes.
+- Password handling
