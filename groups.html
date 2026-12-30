@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Groups | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="groups-page">
+
+    <!-- HEADER -->
+  <header class="groups-header">
+
+    <a href="dashboard.html" class="brand-logo">
+        <img src="campusconnect-logo.png" alt="CampusConnect Logo">
+        <h2>CampusConnect</h2>
+    </a>
+
+    <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="feed.html">News Feed</a>
+        <a href="friends.html">Friends</a>
+        <a href="groups.html" class="active">Study Groups</a>
+        <a href="profile.html">My Profile</a>
+        <a href="privacy.html">Privacy Settings</a>
+    </nav>
+
+    <button id="logoutButton" class="logout-btn">
+        Logout
+    </button>
+
+</header>
+
+    <main class="groups-container">
+
+        <!-- INTRODUCTION -->
+        <section class="groups-hero">
+            <div>
+                <span class="section-label">LEARN TOGETHER</span>
+                <h1>Find Your Study Community</h1>
+                <p>
+                    Connect with classmates, exchange knowledge and
+                    achieve your academic goals together.
+                </p>
+            </div>
+
+            <div class="hero-decoration">✦</div>
+        </section>
+
+        <!-- SEARCH AND CREATE -->
+        <section class="groups-toolbar">
+
+            <div class="groups-search">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="groupSearch"
+                    placeholder="Search groups or subjects..."
+                >
+            </div>
+
+            <button id="showCreateGroup" class="create-group-btn">
+                + Create Study Group
+            </button>
+
+        </section>
+
+        <!-- CREATE GROUP FORM -->
+        <section id="createGroupSection" class="create-group-card" hidden>
+
+            <div class="section-title">
+                <div>
+                    <span class="section-label">START SOMETHING NEW</span>
+                    <h2>Create a Study Group</h2>
+                </div>
+                <button id="closeCreateGroup" class="close-form-btn"
+                    type="button">✕</button>
+            </div>
+
+            <form id="createGroupForm">
+
+                <div class="group-form-grid">
+
+                    <div class="group-form-field">
+                        <label for="groupName">Group Name</label>
+                        <input
+                            type="text"
+                            id="groupName"
+                            maxlength="100"
+                            placeholder="e.g. Programming Study Circle"
+                            required
+                        >
+                    </div>
+
+                    <div class="group-form-field">
+                        <label for="groupSubject">Subject</label>
+                        <input
+                            type="text"
+                            id="groupSubject"
+                            maxlength="100"
+                            placeholder="e.g. Web Development"
+                            required
+                        >
+                    </div>
+
+                    <div class="group-form-field full-width">
+                        <label for="groupDescription">Description</label>
+                        <textarea
+                            id="groupDescription"
+                            maxlength="2000"
+                            rows="4"
+                            placeholder="What will members learn or discuss?"
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <p id="createGroupMessage" class="group-message"></p>
+
+                <button type="submit" class="create-submit-btn">
+                    Create Group
+                </button>
+
+            </form>
+        </section>
+
+        <!-- MY GROUPS -->
+        <section class="groups-section">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-label">YOUR COMMUNITY</span>
+                    <h2>My Study Groups</h2>
+                </div>
+            </div>
+
+            <div id="myGroupsList" class="groups-grid">
+                <p class="groups-loading">Loading your groups...</p>
+            </div>
+
+        </section>
+
+        <!-- DISCOVER GROUPS -->
+        <section class="groups-section">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-label">EXPLORE & CONNECT</span>
+                    <h2>Discover Study Groups</h2>
+                    <p class="section-description">
+                        Find a community that matches your interests.
+                    </p>
+                </div>
+                <span id="groupsCount" class="groups-count">0 Groups</span>
+            </div>
+
+            <div id="allGroupsList" class="groups-grid">
+                <p class="groups-loading">Loading study groups...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- GROUP MEMBERS MODAL -->
+    <div id="membersModal" class="members-modal" hidden>
+        <div class="members-modal-card">
+            <button id="closeMembersModal" class="close-form-btn"
+                type="button">✕</button>
+            <h2>Group Members</h2>
+            <div id="groupMembersList"></div>
+        </div>
+    </div>
+
+    <footer class="groups-footer">
+        <p>© 2026 CampusConnect · Northbridge University</p>
+        <p>Connect. Share. Learn. Grow.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

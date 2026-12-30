@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | News Feed</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    
+<header class="dashboard-header">
+
+    <a href="dashboard.html" class="brand-logo">
+        <img src="campusconnect-logo.png" alt="CampusConnect Logo">
+        <h2>CampusConnect</h2>
+    </a>
+
+    <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="feed.html" class="active">News Feed</a>
+        <a href="friends.html">Friends</a>
+        <a href="groups.html">Study Groups</a>
+        <a href="profile.html">My Profile</a>
+        <a href="privacy.html">Privacy Settings</a>
+
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+
+</header>
+
+
+    <main class="feed-container" id="feedPage">
+
+        <section class="feed-heading">
+            <h1>Campus News Feed</h1>
+            <p>Connect, share and stay updated with your campus community.</p>
+        </section>
+
+        <!-- CREATE POST -->
+        <section class="create-post-card">
+
+            <h2>Share Something</h2>
+
+            <form id="postForm">
+
+                <textarea
+                    id="postContent"
+                    placeholder="What's happening on campus?"
+                    maxlength="2000"
+                ></textarea>
+
+                <!-- IMAGE UPLOAD -->
+                <div class="post-image-upload">
+
+                    <label for="postImage">
+                        📷 Add an Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="postImage"
+                        name="image"
+                        accept="image/jpeg,image/png,image/gif,image/webp"
+                    >
+
+                    <img
+                        id="imagePreview"
+                        alt="Selected image preview"
+                        style="display: none; max-width: 250px; margin-top: 10px;"
+                    >
+
+                    <!-- REMOVE IMAGE BUTTON -->
+                    <button
+                        type="button"
+                        id="removeImage"
+                        class="remove-image-btn"
+                        style="display: none;"
+                    >
+                        ✕ Remove Image
+                    </button>
+
+                </div>
+
+                <div class="post-form-footer">
+
+                    <span>
+                        Share your thoughts with your university community.
+                    </span>
+
+                    <button type="submit" class="post-submit-btn">
+                        Publish Post
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="postMessage"></p>
+
+        </section>
+
+        <!-- DISPLAY POSTS -->
+        <section class="posts-section">
+
+            <h2>Recent Posts</h2>
+
+            <div id="postsList">
+                <p>Loading posts...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

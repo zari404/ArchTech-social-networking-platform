@@ -1,0 +1,295 @@
+
+/* =====================================
+   CAMPUSCONNECT PRIVACY SETTINGS
+   MATCHING DASHBOARD DESIGN
+===================================== */
+
+.privacy-container {
+    max-width: 1000px;
+}
+
+/* HEADER */
+
+.privacy-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* WELCOME SECTION */
+
+.privacy-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(135deg, #244B38, #54745E);
+}
+
+.privacy-welcome h1 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.privacy-welcome p {
+    color: #E5EBDD;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.privacy-welcome .privacy-label {
+    color: #C5D7B9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.privacy-lock {
+    font-size: 65px;
+    background: rgba(255,255,255,0.12);
+    width: 115px;
+    height: 115px;
+    min-width: 115px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN SETTINGS CARD */
+
+.privacy-settings-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(36,75,56,0.09);
+    margin-bottom: 25px;
+    border: 1px solid #DDE5D5;
+}
+
+/* TITLE */
+
+.privacy-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.privacy-title h2 {
+    color: #244B38;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.privacy-title p {
+    color: #718073;
+    font-size: 14px;
+}
+
+.privacy-status {
+    background: #DDE5D5;
+    color: #244B38;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* INDIVIDUAL SETTINGS */
+
+.privacy-setting {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 0;
+    border-bottom: 1px solid #E8EDE4;
+}
+
+.privacy-setting-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    background: #EAF0E5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.privacy-setting-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.privacy-setting-info h3 {
+    color: #244B38;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.privacy-setting-info p {
+    color: #718073;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* DROPDOWNS */
+
+.privacy-setting select {
+    width: 190px;
+    padding: 12px 14px;
+    background: #F8F9F5;
+    color: #244B38;
+    border: 1px solid #C8D3C2;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+}
+
+.privacy-setting select:focus {
+    border-color: #54745E;
+    box-shadow: 0 0 0 3px rgba(84,116,94,0.12);
+}
+
+/* SAVE AREA */
+
+.privacy-save-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+#privacyMessage {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#savePrivacy {
+    background: #244B38;
+    color: white;
+    border: none;
+    padding: 13px 27px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#savePrivacy:hover {
+    background: #54745E;
+    transform: translateY(-2px);
+}
+
+#savePrivacy:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* BACK LINK */
+
+.privacy-back-link {
+    display: inline-block;
+    color: #244B38;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 10px 0 35px;
+}
+
+.privacy-back-link:hover {
+    color: #78916D;
+}
+
+/* FOOTER */
+
+.privacy-footer {
+    background: #244B38;
+    color: #F3F1E7;
+    text-align: center;
+    padding: 25px 15px;
+    line-height: 1.8;
+}
+
+.privacy-footer small {
+    color: #DDE5D5;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .privacy-header-actions {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .privacy-welcome {
+        padding: 28px;
+    }
+
+    .privacy-lock {
+        display: none;
+    }
+
+    .privacy-settings-card {
+        padding: 22px;
+    }
+
+    .privacy-setting {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .privacy-setting-info {
+        flex-basis: calc(100% - 65px);
+    }
+
+    .privacy-setting select {
+        width: 100%;
+    }
+
+    .privacy-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .privacy-save-area {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #savePrivacy {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .dashboard-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .privacy-header-actions {
+        justify-content: center;
+    }
+
+    .privacy-welcome h1 {
+        font-size: 25px;
+    }
+
+}

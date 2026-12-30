@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="dashboard-header">
+
+    <a href="dashboard.html" class="brand-logo">
+        <img src="campusconnect-logo.png" alt="CampusConnect Logo">
+        <h2>CampusConnect</h2>
+    </a>
+
+    <nav class="main-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="feed.html">News Feed</a>
+        <a href="friends.html">Friends</a>
+        <a href="groups.html">Study Groups</a>
+        <a href="profile.html">My Profile</a>
+        <a href="privacy.html">Privacy Settings</a>
+
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+
+</header>
+
+    <main class="dashboard-container" id="dashboardPage">
+
+        <section class="welcome-section">
+            <h1>Welcome, <span id="welcomeName">Student</span>!</h1>
+            <p>Your campus community is waiting for you.</p>
+        </section>
+
+        <section class="profile-card">
+            <h2>My Student Profile</h2>
+
+            <p><strong>Name:</strong> <span id="profileName">Loading...</span></p>
+
+            <p><strong>Email:</strong> <span id="profileEmail">Loading...</span></p>
+
+            <p><strong>Student ID:</strong> <span id="studentId">Loading...</span></p>
+        </section>
+
+        <section class="dashboard-features">
+            <h2>Explore CampusConnect</h2>
+
+            <div class="dashboard-grid">
+
+                <div class="dashboard-card">
+    <h3>News Feed</h3>
+    <p>See what's happening around your campus.</p>
+    <a href="feed.html" class="dashboard-link">Explore Feed</a>
+</div>
+
+                <div class="dashboard-card">
+                    <h3>Friends</h3>
+                    <p>Connect with fellow university students.</p>
+                    <a href="friends.html" class="dashboard-link">Find Friends</a>
+                </div>
+
+                
+<div class="dashboard-card">
+    <h3>Study Groups</h3>
+    <p>Collaborate with classmates and learn together.</p>
+    <a href="groups.html" class="dashboard-link">
+        Explore Groups
+    </a>
+</div>
+
+                <div class="dashboard-card">
+                    <h3>Campus Events</h3>
+                    <p>Discover upcoming university events.</p>
+                </div>
+<div class="dashboard-card">
+    <h3>Privacy Settings</h3>
+    <p>Manage your profile visibility and control who can contact you.</p>
+    <a href="privacy.html" class="dashboard-link">Manage Privacy</a>
+</div>
+            </div>
+        
+        </section>
+
+    </main>
+<script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

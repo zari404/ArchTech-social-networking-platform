@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+
+    <a href="dashboard.html" class="brand-logo">
+        <img src="campusconnect-logo.png" alt="CampusConnect Logo">
+        <h2>CampusConnect</h2>
+    </a>
+
+    <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="feed.html">News Feed</a>
+        <a href="friends.html" class="active">Friends</a>
+        <a href="groups.html">Study Groups</a>
+        <a href="profile.html">My Profile</a>
+        <a href="privacy.html">Privacy Settings</a>
+
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+
+</header>
+
+    <main class="friends-container" id="friendsPage">
+
+        <section class="friends-heading">
+            <h1>Find Your Campus Community 👥</h1>
+            <p>Discover fellow students and build meaningful connections.</p>
+        </section>
+
+        <!-- STUDENT DIRECTORY -->
+        <section class="friends-section">
+            <h2>Discover Students</h2>
+            <div id="studentsList" class="students-grid">
+                Loading students...
+            </div>
+        </section>
+
+        <!-- RECEIVED REQUESTS -->
+        <section class="friends-section">
+            <h2>Friend Requests</h2>
+            <div id="requestsList">
+                Loading requests...
+            </div>
+        </section>
+
+        <!-- MY FRIENDS -->
+        <section class="friends-section">
+            <h2>My Friends</h2>
+            <div id="friendsList" class="students-grid">
+                Loading friends...
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

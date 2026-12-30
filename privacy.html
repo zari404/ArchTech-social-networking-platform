@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Settings | CampusConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="privacy.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+<header class="dashboard-header">
+
+    <a href="dashboard.html" class="brand-logo">
+        <img src="campusconnect-logo.png" alt="CampusConnect Logo">
+        <h2>CampusConnect</h2>
+    </a>
+
+    <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="feed.html">News Feed</a>
+        <a href="friends.html">Friends</a>
+        <a href="groups.html">Study Groups</a>
+        <a href="profile.html">My Profile</a>
+        <a href="privacy.html" class="active">Privacy Settings</a>
+
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+
+</header>
+
+    <main class="dashboard-container privacy-container">
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome-section privacy-welcome">
+
+            <div>
+
+                <p class="privacy-label">ACCOUNT MANAGEMENT</p>
+
+                <h1>Privacy & Security</h1>
+
+                <p>
+                    Your privacy matters. Manage your personal information
+                    and decide how other students interact with you.
+                </p>
+
+            </div>
+
+            <div class="privacy-lock">🔒</div>
+
+        </section>
+
+
+        <!-- PRIVACY SETTINGS -->
+
+        <section class="privacy-settings-card">
+
+            <div class="privacy-title">
+
+                <div>
+
+                    <h2>Privacy Preferences</h2>
+
+                    <p>
+                        Customize your privacy preferences below.
+                    </p>
+
+                </div>
+
+                <span class="privacy-status">
+                    Your Account
+                </span>
+
+            </div>
+
+
+            <!-- PRIVACY FORM -->
+
+            <form id="privacyForm">
+
+                <!-- PROFILE VISIBILITY -->
+
+                <div class="privacy-setting">
+
+                    <div class="privacy-setting-icon">👤</div>
+
+                    <div class="privacy-setting-info">
+
+                        <h3>Profile Visibility</h3>
+
+                        <p>
+                            Choose who can view your student profile.
+                        </p>
+
+                    </div>
+
+                    <select id="profileVisibility" required>
+
+                        <option value="public">Public</option>
+
+                        <option value="friends">Friends Only</option>
+
+                        <option value="private">Private</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- FRIEND REQUESTS -->
+
+                <div class="privacy-setting">
+
+                    <div class="privacy-setting-icon">🤝</div>
+
+                    <div class="privacy-setting-info">
+
+                        <h3>Friend Requests</h3>
+
+                        <p>
+                            Decide who can send you friend requests.
+                        </p>
+
+                    </div>
+
+                    <select id="friendRequests" required>
+
+                        <option value="everyone">Everyone</option>
+
+                        <option value="friends_of_friends">
+                            Friends of Friends
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- EMAIL VISIBILITY -->
+
+                <div class="privacy-setting">
+
+                    <div class="privacy-setting-icon">✉️</div>
+
+                    <div class="privacy-setting-info">
+
+                        <h3>Email Visibility</h3>
+
+                        <p>
+                            Control whether other students can see your email.
+                        </p>
+
+                    </div>
+
+                    <select id="emailVisibility" required>
+
+                        <option value="hidden">Hidden</option>
+
+                        <option value="visible">Visible</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- PHONE VISIBILITY -->
+
+                <div class="privacy-setting">
+
+                    <div class="privacy-setting-icon">📱</div>
+
+                    <div class="privacy-setting-info">
+
+                        <h3>Phone Visibility</h3>
+
+                        <p>
+                            Decide whether your phone number is visible.
+                        </p>
+
+                    </div>
+
+                    <select id="phoneVisibility" required>
+
+                        <option value="hidden">Hidden</option>
+
+                        <option value="visible">Visible</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- SAVE BUTTON -->
+
+                <div class="privacy-save-area">
+
+                    <p id="privacyMessage"></p>
+
+                    <button id="savePrivacy" type="submit">
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <a href="dashboard.html" class="privacy-back-link">
+            ← Back to Dashboard
+        </a>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="privacy-footer">
+
+        <p>© 2026 CampusConnect. All rights reserved.</p>
+
+        <small>Connect. Learn. Grow.</small>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+    <script src="privacy.js"></script>
+
+</body>
+</html>
